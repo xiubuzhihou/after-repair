@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f2efe7">
+  <meta name="description" content="一份关于旧物、时间与继续使用的私人档案。">
+  <title>修补之后 / AFTER REPAIR</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">跳到正文</a>
+  <header class="site-header">
+    <div class="progress" aria-hidden="true"></div>
+    <div class="shell topbar">
+      <a class="wordmark" href="#cover">修补之后</a>
+      <nav aria-label="阅读章节">
+        <a href="#cover" aria-current="location">封面</a>
+        <a href="#preface">序言</a>
+        <a href="#bowl-entry">旧碗</a>
+        <a href="#shirt-entry">衬衫</a>
+        <a href="#book-entry">旧书</a>
+        <a href="#process">修补</a>
+        <a href="#epilogue">尾声</a>
+      </nav>
+      <span class="edition" lang="en">AFTER REPAIR</span>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <section class="cover" id="cover" aria-labelledby="title">
+      <div class="shell cover-grid">
+        <div class="cover-copy">
+          <p class="eyebrow">一份关于旧物、时间与继续使用的私人档案</p>
+          <h1 id="title">修补之后</h1>
+          <p class="english-title" lang="en">AFTER REPAIR</p>
+          <p class="intro">有些东西，修好了也回不到从前。<br>但我们仍然决定留下。</p>
+          <a class="read-link" href="#preface">开始阅读 <span aria-hidden="true">↓</span></a>
+        </div>
+        <figure class="cover-image">
+          <!-- 实拍来源：Pexels #210660，https://www.pexels.com/photo/210660/；https://www.pexels.com/license/ -->
+          <img src="images/cover-photo.jpg" width="1500" height="1000" alt="窗边桌面上的摊开笔记本，钢笔搁在书页上，后方有一只杯子" fetchpriority="high">
+        </figure>
+      </div>
+    </section>
+
+    <section class="preface chapter" id="preface" aria-labelledby="preface-title">
+      <div class="shell preface-grid reveal">
+        <div><p class="eyebrow">编辑手记</p><h2 id="preface-title">留下的理由</h2></div>
+        <div class="reading">
+          <p>碗沿少了一小块，衬衫腋下松了线，书翻到常读的一页就会自己散开。这些东西原先都搁在一边，等一个空闲的下午。</p>
+          <p>缺口补过，针脚还在，卷过的书页也不会变成新纸。我们记下的是修好以后，它们又回到了哪里。</p>
+          <p class="note">以下三件旧物为示例叙事，配图为原创静物插画。</p>
+        </div>
+      </div>
+    </section>
+
+    <article class="bowl-chapter chapter" id="bowl-entry" aria-labelledby="bowl-title">
+      <div class="shell bowl-grid">
+        <figure class="scene bowl-scene reveal" data-image-switch>
+          <div class="bowl-view" id="bowl-views">
+            <img src="images/bowl-before.svg" width="900" height="750" alt="修补前：斜上方看见米色粗陶碗的缺口，断面露出陶胎" data-view="before">
+            <img src="images/bowl.svg" width="900" height="750" alt="现在：同一处碗沿缺口已填平，边缘留有浅褐色接缝，碗里放着旧钥匙" data-view="after" hidden>
+          </div>
+          <figcaption>
+            <span>同一只碗，从搬家时磕破，到摆在玄关收纳钥匙。</span>
+            <span class="image-controls" role="group" aria-label="切换碗的修补前后画面" hidden>
+              <button type="button" class="image-toggle" data-image="before" aria-controls="bowl-views" aria-pressed="true">看修补前</button>
+              <button type="button" class="image-toggle" data-image="after" aria-controls="bowl-views" aria-pressed="false">看现在</button>
+            </span>
+            <span class="sr-only" role="status"></span>
+          </figcaption>
+        </figure>
+        <div class="narrative reveal">
+          <p class="eyebrow">一只缺口的碗</p><h2 id="bowl-title">裂开之后</h2>
+          <div class="reading">
+            <p>搬家那天，这只碗从最下面的纸箱滑出来，磕在门槛上。母亲把碎片包在旧报纸里，连碗一起交给修陶的师傅。</p>
+            <p>取回来时，米釉粗陶的缺口已经填平，接缝还隐约看得见。没确认修补材料是否适合接触食物，母亲就把它摆在玄关，盛每天进门时掏出来的钥匙。</p>
+          </div>
+          <p class="pullquote">缺口补平了，来路没有。</p>
+          <a class="next-link" href="#shirt-entry">接着看衬衫 <span aria-hidden="true">→</span></a>
+        </div>
+      </div>
+    </article>
+
+    <article class="shirt-chapter chapter" id="shirt-entry" aria-labelledby="shirt-title">
+      <div class="shell shirt-grid">
+        <div class="narrative reveal">
+          <p class="eyebrow">一件缝补的衬衫</p><h2 id="shirt-title">针脚之间</h2>
+          <div class="reading">
+            <p>那年夏天，他每周六都穿这件棉布衬衫去菜场。袖子卷到肘上，回来再抖掉口袋里的葱叶。</p>
+            <p>有次伸手提袋子，磨薄的腋下忽然扯开一点。他裁了块旧枕套垫在里侧，用手头的红线往返缝牢。下个周六，袖口照旧卷了两折。</p>
+          </div>
+          <p class="pullquote">抬起手，才看得见红线。</p>
+        </div>
+        <figure class="scene shirt-scene reveal">
+          <!-- 实拍替换：接近方形，建议至少 1200 × 1020，保留衣身和袖口。 -->
+          <img src="images/shirt.svg" width="900" height="760" alt="带自然褶皱的灰蓝棉衬衫铺在光下，一侧腋缝留着几针暗红色缝线" loading="lazy" decoding="async">
+          <figcaption>晾衣服时，才容易看见那几针。</figcaption>
+        </figure>
+      </div>
+      <div class="shell"><a class="next-link" href="#book-entry">翻到旧书 <span aria-hidden="true">→</span></a></div>
+    </article>
+
+    <article class="book-chapter chapter" id="book-entry" aria-labelledby="book-title">
+      <div class="shell">
+        <div class="book-heading reveal"><p class="eyebrow">一本重新装订的书</p><h2 id="book-title">书脊以内</h2></div>
+        <figure class="scene book-scene reveal" data-image-switch>
+          <!-- 实拍替换：横幅约 7:4，建议至少 1600 × 920，车票夹在书页间，纸上保留淡铅笔下划线。 -->
+          <div class="book-view" id="book-views">
+            <img src="images/book.svg" width="1080" height="620" alt="自然摊开的旧书，一角旧车票从右页上方露出来" data-view="open">
+            <img src="images/book-page.svg" width="1080" height="620" alt="旧书近景插画：车票露出一角，纸面上的铅笔线沿一行印字起伏，句尾更淡" data-view="page" data-caption="近看那一页：铅笔线沿着印字起伏，到句尾渐淡。" hidden>
+          </div>
+          <figcaption class="book-controls">
+            <span class="book-caption" data-image-caption>翻开的书页之间，还夹着那张十年前的车票。</span>
+            <span class="image-controls" role="group" aria-label="切换旧书画面" hidden>
+              <button type="button" class="image-toggle" data-image="open" aria-controls="book-views" aria-pressed="true">看整本书</button>
+              <button type="button" class="image-toggle" data-image="page" aria-controls="book-views" aria-pressed="false">翻到那一页</button>
+            </span>
+            <span class="sr-only" role="status"></span>
+          </figcaption>
+        </figure>
+        <div class="book-reading reveal">
+          <div class="reading">
+            <p>书里夹着一张十年前的车票，正好卡在最先散开的那叠页里。重装前，她把散页按页码摊在桌上，顺手压平几个卷角，却没擦掉铅笔划过的地方。</p>
+            <p>新线沿旧孔穿过，书脊比从前略厚。现在读到那一页，车票还在，书也能安安稳稳搁在膝上。</p>
+          </div>
+          <p class="pullquote">纸可以归位，<br>读过的日子不用。</p>
+        </div>
+        <a class="next-link book-next" href="#record-form">写下我的旧物 <span aria-hidden="true">→</span></a>
+      </div>
+    </article>
+
+    <section class="process chapter" id="process" aria-labelledby="process-title">
+      <div class="shell process-grid reveal">
+        <div><p class="eyebrow">回到那只碗</p><h2 id="process-title">修补记录</h2><p class="process-intro">从发现裂纹，到给它安排一个新用处。</p></div>
+        <ol class="timeline">
+          <li><h3>发现损伤</h3><p>擦干碗身，用侧光照，看清裂纹从碗沿延伸到侧面。</p></li>
+          <li><h3>判断是否修补</h3><p>把碎片与缺口比对。碗底还能站稳，可以留作收纳。</p></li>
+          <li><h3>动手修复</h3><p>修陶师傅对齐碎片，填平缺口，接合处仍有一条浅痕。</p></li>
+          <li><h3>继续使用</h3><p>把碗挪到玄关，每天进门随手放钥匙。</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="epilogue chapter" id="epilogue" aria-labelledby="epilogue-title">
+      <div class="shell epilogue-inner reveal">
+        <h2 id="epilogue-title">你会留下哪一件？</h2>
+        <p class="invitation">也许它就在手边。写下一件你还想继续使用的旧物。</p>
+        <div class="record-area">
+          <p id="record-warning" role="status" aria-atomic="true"></p>
+          <form id="record-form" tabindex="-1" novalidate>
+            <label for="record-input">我的旧物记录 <span>（120 字以内）</span></label>
+            <div class="record-line">
+              <input id="record-input" name="record" type="text" maxlength="120" required placeholder="例如：椅背重新上过漆的那把木椅" aria-describedby="record-help record-warning">
+              <button class="save-button" type="submit">保存记录</button>
+            </div>
+            <p id="record-help" class="record-help">仅保存在当前浏览器，不会上传。</p>
+          </form>
+          <p id="record-error" role="alert" aria-atomic="true"></p>
+          <p id="record-status" role="status" aria-atomic="true"></p>
+          <div class="saved" id="saved-record" hidden>
+            <p class="eyebrow">我的记录</p><p id="saved-text"></p>
+            <button type="button" class="text-button" id="delete-record">删除我的记录</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="shell footer"><span>个人旧物档案 / 概念设计</span><a href="#cover">回到封面 ↑</a></footer>
+</body>
+</html>

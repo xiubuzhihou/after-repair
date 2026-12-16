@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 620" width="1080" height="620">
+  <defs>
+    <linearGradient id="wood" x2=".95" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#8f6e55"/><stop offset=".6" stop-color="#63483a"/><stop offset="1" stop-color="#44332d"/></linearGradient>
+    <linearGradient id="left" x2="1" y2=".12" gradientUnits="objectBoundingBox"><stop stop-color="#d9c9a8"/><stop offset=".47" stop-color="#ebd9b4"/><stop offset=".86" stop-color="#c5aa82"/><stop offset="1" stop-color="#897050"/></linearGradient>
+    <linearGradient id="right" x2="1" y2=".5" gradientUnits="objectBoundingBox"><stop stop-color="#a98e6e"/><stop offset=".24" stop-color="#e4cfaa"/><stop offset=".72" stop-color="#d9c097"/><stop offset="1" stop-color="#b89b77"/></linearGradient>
+    <filter id="blur"><feGaussianBlur stdDeviation="19"/></filter><filter id="soft"><feGaussianBlur stdDeviation="5"/></filter>
+    <filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".52" numOctaves="3" stitchTiles="stitch"/></filter>
+    <pattern id="print" width="139" height="17" patternUnits="userSpaceOnUse"><path d="M0 5h16m4 0h24m4 0h11m4 0h30m4 0h17m3 0h20" stroke="#554838" opacity=".34" stroke-width="2" stroke-dasharray="2 1 .7 .8 3 1.2"/></pattern>
+  </defs>
+  <rect width="1080" height="620" fill="url(#wood)"/>
+  <path d="M0 84q423-75 1080 40M0 107q469-78 1080 52M0 369q718-80 1080 32M0 526q452-47 1080 65M0 551q480-43 1080 62" fill="none" stroke="#cead86" opacity=".2"/>
+  <path d="M38-85 389-73 994 620 658 661z" fill="#f9d8a0" opacity=".27" filter="url(#blur)"/>
+  <path d="M187 210q190-48 353 24 201-18 371 101l-89 208-293 11-363-112z" fill="#1e1613" opacity=".68" filter="url(#blur)"/>
+  <g transform="rotate(-7 535 325)">
+    <path d="M174 180q207-62 353 29 174-39 375 53l-74 242q-175-43-303 11-164-92-369-69z" fill="#504b42" stroke="#47392c" stroke-width="4"/>
+    <path d="M191 157q186-59 340 39 170-38 359 45l-71 248q-180-39-294 13-161-90-359-61z" fill="#c0a47d" stroke="#85694c" stroke-width="2"/>
+    <path d="M171 426q188-32 354 64 110-49 297-13m-650-63q177-31 354 64 131-48 300-13m-652-61q158-31 351 62 116-47 306-16" fill="none" stroke="#8f7758" opacity=".65"/>
+    <path d="M188 147q170-64 346 49l-9 278q-158-96-353-66 24-58 16-261z" fill="url(#left)"/>
+    <g transform="translate(679 136) rotate(8)">
+      <path d="M0 3h122v77H0V52l6-5-6-5z" fill="#594437" opacity=".5" filter="url(#soft)"/>
+      <path d="M0 0h122v78H0V50l6-5-6-5z" fill="#cfae8a"/>
+      <text x="13" y="20" fill="#6b493e" font-family="serif" font-size="13" letter-spacing="2">车票</text>
+      <path d="M12 29h90m-90 7h65" stroke="#7f6050" opacity=".64"/>
+    </g>
+    <path d="M534 196q164-62 350 30l-65 243q-161-42-294 5z" fill="url(#right)"/>
+    <path d="M221 200q143-33 281 31l-5 191q-141-69-272-48zm342 32q126-40 270 22l-35 166q-139-39-235 13z" fill="url(#print)"/>
+    <path d="M258 314q29-3 63 2m30 35q37 7 60 22m207-22q42-9 69-9" fill="none" stroke="#605945" stroke-width="1.4" opacity=".75"/>
+    <path d="M534 196q-2 129-9 278" fill="none" stroke="#6e543a" stroke-width="6" opacity=".44" filter="url(#soft)"/>
+    <path d="M533 235v9m-1 43-1 9m-1 48-1 8m-1 48-1 8m-1 31-1 7" fill="none" stroke="#574d3e" stroke-width="2.4" stroke-linecap="round"/>
+  </g>
+  <rect width="1080" height="620" filter="url(#grain)" opacity=".17" style="mix-blend-mode:multiply"/>
+</svg>
